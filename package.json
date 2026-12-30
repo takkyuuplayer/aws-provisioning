@@ -1,16 +1,13 @@
 {
-  "name": "cdk",
+  "name": "aws-provisioning",
   "version": "0.1.0",
   "engines": {
     "node": ">=24"
   },
-  "bin": {
-    "cdk": "bin/cdk.js"
-  },
   "scripts": {
     "build": "tsc",
     "watch": "tsc -w",
-    "cdk": "aws-cdk"
+    "cdk": "cdk"
   },
   "devDependencies": {
     "@types/node": "26.6.11",
