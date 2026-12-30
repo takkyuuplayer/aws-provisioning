@@ -15,10 +15,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
 
-      - uses: actions/setup-node@v7.2.0
+      - uses: jdx/mise-action@v5.7.0
         with:
-          node-version-file: package.json
-          cache: npm
+          install_args: --locked node
+          cache: false
+          minimum_release_age: 7d
 
       - run: npm ci
       - run: npm run build
